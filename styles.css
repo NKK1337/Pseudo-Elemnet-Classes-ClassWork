@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.25rem;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+}
+
+.sub {
+    display: flex;
+    align-items: center;
+    gap: 0.9375rem;
+}
+
+h1::before {
+    content: "🎓";
+}
+
+.desc::first-letter {
+    font-size: 2.5rem;
+    color: blue;
+    font-weight: bold;
+}
+
+.desc::first-line {
+    color: gray;
+    font-style: italic;
+}
+
+.desc::selection {
+    background-color: aquamarine;
+}
+
+.sub li:first-child {
+    color: red;
+    font-weight: bold;
+}
+
+.sub li:nth-child(2) {
+    color: green;
+}
+
+.sub li:last-child {
+    color: magenta;
+}
+
+.sub li:nth-child(2):hover {
+    background-color: violet;
+}
+
+.sub li:nth-child(4):hover {
+    background-color: maroon;
+}
+
+.sub li:nth-child(6):hover {
+    background-color: navajowhite;
+}
+
+.input:focus {
+    color: blue;
+    background-color: yellowgreen;
+}
+
+.login {
+    padding: 0.3125rem;
+    border: none;
+    background: skyblue;
+    color: white;
+    transition: 0.3s;
+}
+
+.login:hover {
+    background: darkblue;
+}
+
+.login:active {
+    transform: scale(0.9);
+}
+
+.container {
+    display: flex;
+    gap: 1.25rem;
+    padding: 1.25rem;
+}
+
+.card {
+    padding: 0.9375rem;
+    border: 0.0625rem solid black;
+    border-radius: 0.625rem;
+    transition: 0.3s;
+}
+
+.card:nth-child(1):hover {
+    background: yellow;
+    transform: scale(1.05);
+}
+
+.card:nth-child(2):hover {
+    background: green;
+    transform: scale(0.9);
+}
+
+.card:nth-child(3):hover {
+    background: gray;
+    transform: rotate(360deg);
+}
+
+footer::after {
+    content: "contact us more";
+    padding: 0.9375rem;
+    color: gray;
+}
